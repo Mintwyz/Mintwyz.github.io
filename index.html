@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yuzhe Wang (王宇哲) · USTC</title>
+  <meta name="description" content="Yuzhe Wang (王宇哲), M.S. Student in AI at USTC. Research on LLM algorithms & post-training (SFT/RL), multimodal representation learning, and self-evolving agents.">
+  <meta name="author" content="Yuzhe Wang">
+  <meta property="og:title" content="Yuzhe Wang (王宇哲) · Academic Homepage">
+  <meta property="og:description" content="M.S. Student in AI at USTC. LLM Algorithms & Post-Training (SFT/RL), Multimodal Representation Learning, and Self-Evolving Agents.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mintwyz.github.io/">
+  <meta property="og:image" content="https://mintwyz.github.io/assets/img/avatar.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://mintwyz.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3EYW%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yuzhe Wang",
+    "alternateName": "王宇哲",
+    "url": "https://mintwyz.github.io/",
+    "email": "mailto:yu221774@mail.ustc.edu.cn",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "University of Science and Technology of China (USTC)"
+    },
+    "sameAs": [
+      "https://github.com/Mintwyz",
+      "https://github.com/openrse"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="nav-brand">Yuzhe Wang</a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#news" data-i18n="nav.news">News</a>
+        <a href="#publications" data-i18n="nav.publications">Publications</a>
+        <a href="#opensource" data-i18n="nav.opensource">Open Source</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#honors" data-i18n="nav.honors">Honors</a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Bio -->
+    <section class="hero" id="about" aria-labelledby="hero-name">
+      <div class="hero-text">
+        <div class="hero-name-row">
+          <h1 id="hero-name">Yuzhe Wang</h1>
+          <span class="hero-alt-name" id="hero-alt-name">王宇哲</span>
+        </div>
+        <p class="hero-affiliation" id="hero-affiliation"></p>
+        <div class="hero-bio" id="hero-bio"></div>
+        <div class="interest-tags" id="interest-tags"></div>
+        <div class="profile-links" id="profile-links"></div>
+      </div>
+      <div class="hero-avatar-wrap">
+        <img src="assets/img/avatar.jpg" alt="Yuzhe Wang portrait" class="hero-avatar" loading="eager">
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section" id="news" aria-labelledby="heading-news">
+      <div class="section-head">
+        <h2 id="heading-news" data-i18n="sections.news">News</h2>
+      </div>
+      <ul class="news-list" id="news-list"></ul>
+    </section>
+
+    <!-- Publications -->
+    <section class="section" id="publications" aria-labelledby="heading-publications">
+      <div class="section-head section-head-row">
+        <div>
+          <h2 id="heading-publications" data-i18n="sections.publications">Publications</h2>
+          <p class="section-note" id="pub-legend"></p>
+        </div>
+        <div class="filter-bar" id="pub-filters" role="tablist" aria-label="Filter publications"></div>
+      </div>
+      <div class="pub-list" id="pub-list"></div>
+    </section>
+
+    <!-- Open Source -->
+    <section class="section" id="opensource" aria-labelledby="heading-opensource">
+      <div class="section-head">
+        <h2 id="heading-opensource" data-i18n="sections.opensource">Open Source</h2>
+      </div>
+      <div id="oss-container"></div>
+    </section>
+
+    <!-- Education & Experience -->
+    <section class="section" id="experience" aria-labelledby="heading-experience">
+      <div class="section-head">
+        <h2 id="heading-experience" data-i18n="sections.experience">Education &amp; Experience</h2>
+      </div>
+      <div class="timeline-list" id="experience-list"></div>
+    </section>
+
+    <!-- Honors & Teaching -->
+    <section class="section" id="honors" aria-labelledby="heading-honors">
+      <div class="section-head">
+        <h2 id="heading-honors" data-i18n="sections.honors">Honors &amp; Teaching</h2>
+      </div>
+      <div class="two-col-grid" id="honors-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-copy"></span>
+      <a href="#top" class="back-top" data-i18n="footer.backTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Paper & Project Figures -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      <div class="lightbox-img-frame">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
