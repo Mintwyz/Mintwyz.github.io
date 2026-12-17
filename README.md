@@ -1,22 +1,22 @@
-# Mintwyz.github.io
+# Yuzhe Wang (王宇哲) · Academic Homepage
 
-王宇哲（Yuzhe Wang）的个人学术主页源码，采用极简学术风格与纯静态零构建架构（HTML + CSS + Vanilla JS），支持中英双语切换、浅/深色主题、论文架构图点击放大（Lightbox）及一键复制 BibTeX。
+<p>
+  <a href="https://mintwyz.github.io/?lang=en"><strong>🌐 Visit Homepage (English)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://mintwyz.github.io/?lang=zh"><strong>🌐 访问中文主页</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://mintwyz.github.io/assets/files/Yuzhe_Wang_CV.pdf"><strong>📄 Public CV (PDF)</strong></a>
+</p>
 
-## 首次部署到 GitHub Pages（3 步上线）
+M.S. Student in AI at **USTC**, focusing on **LLM Algorithms & Post-Training (SFT / RL)**, **Multimodal Representation Learning**, and **Self-Evolving Agents** ([OpenRSE](https://github.com/openrse)).
 
-1. 在 GitHub（`Mintwyz` 账号下）新建一个**公开（Public）仓库**，仓库名必须精确为：
-   `Mintwyz.github.io`
-2. 在本目录执行推送：
-   ```bash
-   git remote add origin https://github.com/Mintwyz/Mintwyz.github.io.git
-   git branch -M main
-   git push -u origin main
-   ```
-3. 等待约 30–60 秒，访问 `https://mintwyz.github.io/` 即可生效（如需检查状态，可在仓库 `Settings -> Pages` 中确认 Source 为 `Deploy from a branch` / `main` / `/ (root)`）。
+---
 
-## 日常维护
+<details>
+<summary><strong>Maintenance &amp; Update Guide（日常更新维护指南）</strong></summary>
 
-- **新增论文 / 修改动态 / 调整顺序**：只需编辑 `assets/js/data.js`，无需修改 HTML。
-- **更新公开版简历 PDF**：替换 `assets/files/Yuzhe_Wang_CV.pdf` 即可。
-- **切换默认语言链接**：对外分享时可用 `https://mintwyz.github.io/?lang=en`（默认英文）或 `https://mintwyz.github.io/?lang=zh`（直达中文）。
-- **本地预览**：在本目录运行 `python -m http.server 8000` 后浏览器访问 `http://127.0.0.1:8000`。
+- **无需本地环境即可更新**：直接在 GitHub 网页端编辑 [`assets/js/data.js`](assets/js/data.js)（新增论文、动态、链接或调整顺序）并提交，GitHub Pages 约 30 秒内自动重新部署。
+- **更新公开版简历 PDF**：替换 [`assets/files/Yuzhe_Wang_CV.pdf`](assets/files/Yuzhe_Wang_CV.pdf)。
+- **本地预览**：在本目录运行 `python -m http.server 8000` 后访问 `http://127.0.0.1:8000`。
+
+</details>
