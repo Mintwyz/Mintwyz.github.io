@@ -221,7 +221,7 @@ img {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 172px;
+  grid-template-columns: minmax(0, 1fr) 188px;
   gap: 36px;
   align-items: start;
   padding: 48px 0 34px;
@@ -334,10 +334,10 @@ img {
 }
 
 .hero-avatar {
-  width: 164px;
-  height: 208px;
+  width: 180px;
+  height: 225px;
   object-fit: cover;
-  object-position: center top;
+  object-position: center center;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
   box-shadow: var(--shadow-sm);
