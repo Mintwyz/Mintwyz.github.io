@@ -252,8 +252,8 @@ window.SITE_DATA = {
       venue: "arXiv 2026",
       title: "AutoRSE: Evaluating LLM Agents as Recommendation Engineers for Self-Evolving Recommender Systems",
       authors: [
-        { name: "Rui Tian" },
-        { name: "Yi Fang" },
+        { name: "Rui Tian", suffix: "*" },
+        { name: "Yi Fang", suffix: "*" },
         { name: "Yejin Hua" },
         { name: "Du Wang" },
         { name: "Yuzhe Wang", me: true },
@@ -261,13 +261,13 @@ window.SITE_DATA = {
         { name: "Zirui Ren" },
         { name: "Xinyu Lin" },
         { name: "Chongming Gao" },
-        { name: "Wenjie Wang" },
+        { name: "Wenjie Wang", suffix: "†" },
         { name: "Fuli Feng" }
       ],
-      image: "assets/img/autorse-workflow.png",
+      image: "assets/img/autorse-overview.png",
       caption: {
-        en: "AutoRSE evaluation loop for Recommender Systems Engineer Agents across six industrial-grade tasks.",
-        zh: "AutoRSE 推荐算法工程师智能体评测闭环：覆盖 6 项工业级推荐任务。"
+        en: "Overview of AutoRSE: task inputs, autonomous optimization loop, and held-out evaluation & trajectory analysis.",
+        zh: "AutoRSE 论文总览图：任务输入、自主优化闭环及隐藏测试评测与轨迹分析。"
       },
       summary: {
         en: "A standardized benchmark evaluating LLM agents as autonomous recommendation engineers across <strong>6 industrial-grade tasks</strong> (TIGER, HSTU, IntSR, WuKong, RankMixer, OneTrans). Empirical trajectory analysis shows agents improve 5/6 baselines (+16.1% avg.) but act largely as <strong>engineering optimizers</strong> rather than algorithmic innovators, identifying automated idea generation as the primary bottleneck.",
@@ -293,8 +293,8 @@ window.SITE_DATA = {
       venue: "ICMR 2026",
       title: "MURE: Hierarchical Multi-Resolution Encoding via Vision-Language Models for Visual Document Retrieval",
       authors: [
-        { name: "Fengbin Zhu" },
-        { name: "Zijing Cai" },
+        { name: "Fengbin Zhu", suffix: "*†" },
+        { name: "Zijing Cai", suffix: "*" },
         { name: "Yuzhe Wang", me: true },
         { name: "Pengyang Shao" },
         { name: "Wenjie Wang" },
@@ -302,10 +302,10 @@ window.SITE_DATA = {
         { name: "Richang Hong" },
         { name: "Tat-Seng Chua" }
       ],
-      image: "assets/img/mure-overview.svg",
+      image: "assets/img/mure-overview.png",
       caption: {
-        en: "MURE: Multi-resolution encoding (X-VisEmb), RMRL cross-granularity fusion, and semantic-aware hierarchical clustering.",
-        zh: "MURE 框架示意：多分辨率采样（X-VisEmb）、RMRL 跨粒度融合与语义感知层次聚类压缩。"
+        en: "Overall architecture of MURE: multi-resolution encoding, RMRL nested training, and semantic-aware hierarchical clustering.",
+        zh: "MURE 论文总览图：多分辨率采样编码、RMRL 嵌套训练与语义感知层次聚类压缩。"
       },
       summary: {
         en: "Predecessor to ResComEmb. Proposes the X-VisEmb multi-resolution encoding paradigm, RMRL cross-granularity feature fusion, and semantic-aware hierarchical clustering compression for high-resolution visual document retrieval, surpassing ColPali on ViDoRe V1/V2 (<strong>87.0 / 59.5 NDCG@5</strong>) with only <strong>50%</strong> visual token budget.",
