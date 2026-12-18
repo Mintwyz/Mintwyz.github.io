@@ -8,6 +8,7 @@ window.SITE_DATA = {
     name: { en: "Yuzhe Wang", zh: "王宇哲" },
     altName: { en: "王宇哲", zh: "Yuzhe Wang" },
     email: "yu221774@mail.ustc.edu.cn",
+    scholar: "https://scholar.google.com/citations?user=9bkjL1MAAAAJ&hl=en",
     github: "https://github.com/Mintwyz",
     openrse: "https://github.com/openrse",
     cvUrl: "assets/files/Yuzhe_Wang_CV.pdf",
@@ -69,6 +70,7 @@ window.SITE_DATA = {
       buttons: {
         cv: "CV (PDF)",
         email: "Email",
+        scholar: "Google Scholar",
         github: "GitHub",
         openrse: "OpenRSE",
         arxiv: "arXiv",
@@ -118,6 +120,7 @@ window.SITE_DATA = {
       buttons: {
         cv: "公开简历 (PDF)",
         email: "邮箱",
+        scholar: "Google Scholar",
         github: "GitHub",
         openrse: "OpenRSE",
         arxiv: "arXiv",
